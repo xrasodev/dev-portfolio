@@ -1,0 +1,51 @@
+---
+import { getEntry } from "astro:content";
+import Icon from "./Icon.astro";
+
+const profileEntry = await getEntry("personal", "profile");
+const personalInfo = profileEntry!.data;
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="bg-background border-t border-border py-12 mt-auto">
+  <div class="max-w-6xl mx-auto px-6 flex flex-col items-center">
+    <div class="flex gap-6 mb-8">
+      {
+        personalInfo.github && (
+          <a
+            href={personalInfo.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-text-secondary hover:text-primary transition-colors"
+            aria-label="GitHub"
+          >
+            <Icon name="github" fill="currentColor" class="h-6 w-6" />
+          </a>
+        )
+      }
+      {
+        personalInfo.linkedin && (
+          <a
+            href={personalInfo.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-text-secondary hover:text-primary transition-colors"
+            aria-label="LinkedIn"
+          >
+            <Icon name="linkedin" fill="currentColor" class="h-6 w-6" />
+          </a>
+        )
+      }
+    </div>
+ 
+    <p class="text-text-secondary text-sm text-center">
+      Designed & Built by <span class="text-primary/80"
+        >{personalInfo.name}</span
+      >
+    </p>
+    <p class="text-text-secondary/60 text-xs mt-2">
+      &copy; {currentYear} All rights reserved.
+    </p>
+  </div>
+</footer>
+

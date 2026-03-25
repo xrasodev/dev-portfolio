@@ -1,0 +1,7 @@
+{
+  "title": "Flashcard App - Angular Client",
+  "description": "A client-side clone of my main flashcard application, rewritten from scratch using Angular and TypeScript. Designed to consume the existing Node/Express backend API.",
+  "technologies": ["Angular", "TypeScript", "Tailwind CSS", "Vercel"],
+  "comingSoon": true,
+  "order": 4
+}

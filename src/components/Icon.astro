@@ -1,0 +1,34 @@
+---
+import { ICON_PATHS } from '../data/icons';
+
+interface Props {
+  name: keyof typeof ICON_PATHS;
+  class?: string;
+  'aria-label'?: string;
+  fill?: string;
+  stroke?: string;
+}
+
+const {
+  name,
+  class: className = 'w-5 h-5',
+  'aria-label': ariaLabel,
+  fill = 'currentColor',
+  stroke = 'none',
+} = Astro.props;
+
+const icon = ICON_PATHS[name];
+---
+
+{icon && (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox={icon.viewBox}
+    fill={fill}
+    stroke={stroke}
+    class={className}
+    aria-label={ariaLabel}
+    aria-hidden={ariaLabel ? undefined : 'true'}
+    set:html={icon.content}
+  />
+)}

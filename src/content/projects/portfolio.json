@@ -1,0 +1,7 @@
+{
+  "title": "Portfolio Website",
+  "description": "My personal developer portfolio, built with Astro for its island architecture and zero-JS default approach. Styled with Tailwind CSS and automatically deployed via Vercel for maximum performance and SEO.",
+  "technologies": ["Astro", "TypeScript", "Tailwind CSS", "Vercel"],
+  "githubUrl": "https://github.com/xrasodev/dev-portfolio",
+  "order": 3
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Xabi Raso",
+  "title": "Software Developer",
+  "shortBio": "I'm a passionate developer focused on creating clean, accessible, and performant web applications. With a strong eye for design and a love for modern web technologies.",
+  "quote": "Developing the modern web.",
+  "location": "The Basque Country, Spain",
+  "email": "contact@example.com",
+  "github": "https://github.com/xrasodev",
+  "linkedin": "https://www.linkedin.com/in/xabi-raso/",
+  "cv_en": "/Xabi_Raso_Resume.pdf",
+  "cv_es": "/Xabi_Raso_CV.pdf",
+  "profileImage": "../../assets/profile.webp",
+  "aboutMe": [
+    "I'm a Software Developer based in the Basque Country, with a strong background in building and maintaining software for industrial environments.",
+    "My background is in R&D and digital transformation, migrating legacy systems to modern web environments. I focus on finding the best technical approach for each project, utilizing tools across the JavaScript and TypeScript ecosystem."
+  ],
+  "skills": [
+    "TypeScript",
+    "Node.js / Express",
+    "React / Next.js",
+    "Supabase / Firebase",
+    "Angular",
+    "E2E Testing / Playwright",
+    "Astro",
+    "Git & CI/CD",
+    "Tailwind CSS",
+    "Web Perf & a11y"
+  ]
+}

@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    "JetBrains Mono", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-mono:
+    "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+
+  /* Premium Color Palette */
+  --color-background: #050505;
+  --color-surface: #0a0a0c;
+  --color-primary: #6366f1; /* Indigo 500 */
+  --color-accent: #06b6d4; /* Cyan 500 */
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #94a3b8;
+  --color-border: #1e293b;
+}
+
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-BoldItalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-secondary);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-text-primary);
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply text-sm font-medium transition-colors py-2;
+    color: var(--color-text-secondary);
+  }
+
+  .nav-link:hover {
+    color: var(--color-primary);
+  }
+
+  .section-container {
+    @apply max-w-5xl mx-auto px-6 py-24 md:py-32;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl mb-12 flex items-center gap-4;
+    color: var(--color-text-primary);
+  }
+
+  .section-title::after {
+    content: "";
+    @apply flex-grow h-px;
+    background-color: var(--color-border);
+  }
+}
+

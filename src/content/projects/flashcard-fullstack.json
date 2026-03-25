@@ -1,0 +1,16 @@
+{
+  "title": "Flashcard App (Full Stack)",
+  "description": "A full-stack monorepo featuring a React client and a Node/Express REST API. Uses a PostgreSQL database hosted on Supabase and includes End-to-End (E2E) testing with Playwright.",
+  "technologies": [
+    "React",
+    "TypeScript",
+    "Node.js",
+    "Supabase",
+    "Tailwind CSS",
+    "Vercel"
+  ],
+  "githubUrl": "",
+  "liveUrl": "https://kaado-app.vercel.app/",
+  "image": "../../assets/flashcard-app.webp",
+  "order": 1
+}

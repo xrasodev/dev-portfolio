@@ -1,0 +1,9 @@
+{
+  "title": "Habit Tracker",
+  "description": "A responsive habit tracking application built with React and Tailwind CSS. Fully integrated with Firebase for secure user authentication and real-time Firestore database management.",
+  "technologies": ["React", "TypeScript", "Firebase", "Tailwind CSS"],
+  "githubUrl": "https://github.com/xrasodev/modern-habit-tracker",
+  "liveUrl": "https://habit-tracker-3-app.web.app/",
+  "image": "../../assets/habit-tracker.webp",
+  "order": 2
+}

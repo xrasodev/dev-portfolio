@@ -1,0 +1,7 @@
+{
+  "title": "Photo Portfolio",
+  "description": "A full-stack platform to showcase photography. The highly visual, responsive client is being built in Angular with Tailwind CSS, supported by a Node.js backend for image management.",
+  "technologies": ["Angular", "TypeScript", "Node.js", "Supabase", "Tailwind CSS", "Vercel"],
+  "comingSoon": true,
+  "order": 5
+}
